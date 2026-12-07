@@ -1,0 +1,6 @@
+# Insert this bundle's plugin row. The row id and package name match the
+# manifest name so identity stays consistent across the market entry, the
+# profile dependencies key and this patch.
+- insert:
+    - id: dsh-auto-todos
+      name: dsh-auto-todos

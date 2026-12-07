@@ -1,0 +1,58 @@
+{
+  "name": "dsh-auto-todos",
+  "version": "0.2.0",
+  "main": "./index.js",
+  "description": "长对话自动待办：Agent 把所有未闭环的后续（等你确认/决定的、以及 Agent 自己没做完的）都登记；输入框旁的按钮展示待办列表，点「执行完成」把明确任务预填到输入框，由你确认后发送。每轮把真实待办清单注入系统提示，减少漏记。跨会话全局共享、持久保存。",
+  "type": "module",
+  "exports": {
+    ".": "./index.js",
+    "./package.json": "./package.json",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./client": "./client.js"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "license": "MIT",
+  "author": "口口口口亦大",
+  "homepage": "https://github.com/jyz48prsbr-netizen/dsh-auto-todos#readme",
+  "bugs": {
+    "url": "https://github.com/jyz48prsbr-netizen/dsh-auto-todos/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "plugin",
+    "todo",
+    "task"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jyz48prsbr-netizen/dsh-auto-todos.git"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-conversation",
+        "@deepseek-ai/dsh-client-connection"
+      ]
+    }
+  },
+  "publishConfig": {
+    "registry": "https://registry.npmjs.org/"
+  }
+}

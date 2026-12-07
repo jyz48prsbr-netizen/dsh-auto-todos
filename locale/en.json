@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Cross-session todos",
+    "description": "In long conversations the agent registers every unresolved follow-up — both items waiting on you (confirmation, decision, missing info) and its own unfinished work. The live pending list is injected each turn to reduce misses. A button by the composer shows the shared list; Complete pre-fills an explicit task for you to confirm and send.",
+    "detail": "docs/DETAIL.md"
+  }
+}
