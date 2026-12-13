@@ -1,6 +1,6 @@
 {
   "name": "dsh-auto-todos",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "main": "./index.js",
   "description": "长对话自动待办：Agent 把所有未闭环的后续（等你确认/决定的、以及 Agent 自己没做完的）都登记；输入框旁的按钮展示待办列表，点「执行完成」把明确任务预填到输入框，由你确认后发送。每轮把真实待办清单注入系统提示，减少漏记。跨会话全局共享、持久保存。",
   "type": "module",
@@ -50,9 +50,15 @@
         "@deepseek-ai/dsh-client-ui-conversation",
         "@deepseek-ai/dsh-client-connection"
       ]
+    },
+    "compatibility": {
+      "dsh": ">=0.2.0-rc.1 <0.4.0-0"
     }
   },
   "publishConfig": {
     "registry": "https://registry.npmjs.org/"
+  },
+  "engines": {
+    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
   }
 }
